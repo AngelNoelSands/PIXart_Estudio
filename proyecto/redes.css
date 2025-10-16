@@ -1,0 +1,180 @@
+/* =================================================================== */
+/* ESTILOS GENERALES Y LAYOUT BASE */
+/* =================================================================== */
+
+body {
+    font-family: Poppins, sans-serif;
+    background-color: #f0e6ff; /* Lila suave */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #333; /* Negro */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    font-family: 'Pacifico', cursive;
+}
+
+.contenedor {
+    max-width: 1200px; /* Ancho ajustado */
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    text-align: center;
+    color: #5d489f; /* Morado oscuro */
+    margin: 3rem 0 2rem 0;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+footer {
+    background-color: #333; /* Negro */
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+
+/* =================================================================== */
+/* BARRA DE NAVEGACIÓN (Estilo de Botón Unificado) */
+/* =================================================================== */
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 2rem auto 3rem auto;
+    padding: 1.5rem;
+    background-color: #f0f0f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+}
+
+.nav-button {
+    background-color: #7B68EE; /* Morado principal */
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2); 
+    flex-grow: 0;
+}
+
+.nav-button:hover {
+    background-color: #5d489f; /* Morado oscuro al pasar el ratón */
+    transform: translateY(-2px) scale(1.02);
+}
+
+
+/* =================================================================== */
+/* LISTA DE REDES SOCIALES (MEJORADA) */
+/* =================================================================== */
+
+.social-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column; /* Apilamos verticalmente */
+    gap: 25px; /* Espacio entre cada elemento de la red */
+    max-width: 600px; /* Limitamios el ancho para centrar */
+    margin: 0 auto 3rem auto;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.social-item:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+.social-icon {
+    width: 45px; /* Tamaño del icono */
+    height: 45px;
+    margin-right: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.social-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.social-text a {
+    color: #7B68EE; /* Enlace en morado */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-text a:hover {
+    color: #5d489f; /* Morado oscuro al pasar el ratón */
+    text-decoration: underline;
+}
+
+
+/* =================================================================== */
+/* MEDIA QUERIES (RESPONSIVE) */
+/* =================================================================== */
+
+@media (max-width: 768px) {
+    .contenedor {
+        margin: 1rem auto;
+        padding: 0.5rem;
+    }
+    
+    .nav-links {
+        gap: 8px;
+        padding: 0.8rem;
+    }
+
+    .nav-button {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+        flex-basis: 45%; /* Permite 2 botones por fila en móvil */
+        text-align: center;
+    }
+    
+    .title {
+        font-size: 1.8rem;
+        margin-top: 2rem;
+    }
+
+    .social-item {
+        padding: 15px;
+    }
+
+    .social-icon {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .social-text {
+        font-size: 1rem;
+    }
+}

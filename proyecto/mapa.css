@@ -1,0 +1,122 @@
+/* =================================================================== */
+/* ESTILOS GENERALES Y LAYOUT BASE */
+/* =================================================================== */
+
+body {
+    font-family: Poppins, sans-serif;
+    background-color: #f0e6ff; /* Lila suave */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #333; /* Negro */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    font-family: 'Pacifico', cursive;
+}
+
+.contenedor {
+    max-width: 1200px; /* Ancho ajustado para la página MAPA */
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+    text-align: center;
+    color: #5d489f; /* Morado oscuro */
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.mapa {
+    padding: 20px 0;
+}
+
+.mapa iframe {
+    /* El iframe ahora ocupa el 100% del espacio dentro del div.mapa */
+    display: block;
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+footer {
+    background-color: #333; /* Negro */
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+
+/* =================================================================== */
+/* BARRA DE NAVEGACIÓN (Estilo de Botón Unificado) */
+/* =================================================================== */
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px; /* Espacio entre botones */
+    margin: 2rem auto 3rem auto;
+    padding: 1.5rem;
+    background-color: #f0f0f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+}
+
+.nav-button {
+    background-color: #7B68EE; /* Morado principal */
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px; /* Bordes medianos */
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2); /* Sombra de botón */
+    flex-grow: 0;
+}
+
+.nav-button:hover {
+    background-color: #5d489f; /* Morado oscuro al pasar el ratón */
+    transform: translateY(-2px) scale(1.02);
+}
+
+/* =================================================================== */
+/* MEDIA QUERIES (RESPONSIVE) */
+/* =================================================================== */
+
+@media (max-width: 768px) {
+    .contenedor {
+        margin: 1rem auto;
+        padding: 0.5rem;
+    }
+    
+    .nav-links {
+        gap: 8px;
+        padding: 0.8rem;
+    }
+
+    .nav-button {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+        flex-basis: 45%; /* Permite 2 botones por fila en móvil */
+        text-align: center;
+    }
+
+    h3 {
+        font-size: 1.4rem;
+    }
+}

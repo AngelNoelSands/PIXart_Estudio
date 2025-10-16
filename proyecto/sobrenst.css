@@ -1,0 +1,209 @@
+/* =================================================================== */
+/* ESTILOS GENERALES Y LAYOUT BASE */
+/* =================================================================== */
+
+body {
+    font-family: Poppins, sans-serif;
+    background-color: #f0e6ff; /* Lila suave */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #333; /* Negro */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    font-family: 'Pacifico', cursive;
+}
+
+.contenedor {
+    max-width: 1000px; /* Ancho cómodo para el texto */
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: #333; /* Negro */
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+
+/* =================================================================== */
+/* BARRA DE NAVEGACIÓN (Estilo de Botón Unificado) */
+/* =================================================================== */
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 2rem auto 3rem auto;
+    padding: 1.5rem;
+    background-color: #f0f0f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+}
+
+.nav-button {
+    background-color: #7B68EE; /* Morado principal */
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2); 
+    flex-grow: 0;
+}
+
+.nav-button:hover {
+    background-color: #5d489f; /* Morado oscuro al pasar el ratón */
+    transform: translateY(-2px) scale(1.02);
+}
+
+
+/* =================================================================== */
+/* SECCIÓN SOBRE MÍ (about-us) */
+/* =================================================================== */
+
+.about-us {
+    padding: 20px;
+    line-height: 1.8; /* Mejora la legibilidad del texto */
+}
+
+.about-us h2 {
+    color: #5d489f;
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+}
+
+.about-us p {
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-us strong {
+    color: #444; /* Resalta el texto fuerte */
+}
+
+.about-us .cita {
+    text-align: center;
+    font-style: italic;
+    color: #7B68EE;
+    margin: 3rem 0;
+    padding: 0 10%;
+}
+
+/* Estilos para la sección de Highlights */
+.highlights {
+    background-color: #f7f3ff; /* Fondo morado claro */
+    padding: 25px;
+    border-radius: 10px;
+    margin: 3rem 0;
+    border-left: 5px solid #7B68EE;
+}
+
+.highlights h3 {
+    color: #5d489f;
+    font-size: 1.6rem;
+    margin-top: 0;
+    text-align: left;
+}
+
+.highlights ul {
+    list-style: none;
+    padding: 0;
+}
+
+.highlights li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #e0d0f0;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.highlights li:last-child {
+    border-bottom: none;
+}
+
+
+/* ESTILO UNIFICADO: Botón de acción al final de la sección */
+.btn-action {
+    display: block;
+    width: 250px;
+    margin: 4rem auto 2rem auto;
+    text-align: center;
+    
+    background-color: #7B68EE; /* Morado principal */
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    
+    /* Propiedades de botón unificado */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+.btn-action:hover {
+    background-color: #5d489f; /* Morado oscuro al pasar el ratón */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =================================================================== */
+/* MEDIA QUERIES (RESPONSIVE) */
+/* =================================================================== */
+
+@media (max-width: 768px) {
+    .contenedor {
+        margin: 1rem auto;
+        padding: 0.5rem;
+    }
+    
+    .nav-links {
+        gap: 8px;
+        padding: 0.8rem;
+    }
+
+    .nav-button {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+        flex-basis: 45%; /* Permite 2 botones por fila en móvil */
+        text-align: center;
+    }
+
+    .about-us {
+        padding: 10px;
+    }
+    
+    .about-us h2 {
+        font-size: 1.8rem;
+    }
+
+    .highlights h3 {
+        font-size: 1.4rem;
+    }
+
+    .btn-action {
+        width: 90%;
+        font-size: 1rem;
+    }
+}

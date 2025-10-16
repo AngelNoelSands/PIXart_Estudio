@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="icon" href="/proyecto/img/favicon.ico" type="image/x-icon" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixArt Studio|contacto</title>
+  <div class="logo">
+  
+  </div>
+  <link rel="stylesheet" href="contacto.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header>
+    <img src="/pagina/img/pincel.png" alt="Logo PixelArte" style="width:60px; vertical-align: middle; border-radius:50%;" />
+    PixArt Studio
+  </header>
+
+  <div class="contenedor">
+
+    <div class="nav-links">
+        <a href="/proyecto/inicio.html" class="nav-button">Inicio</a>
+        <a href="/proyecto/sobrenst.html" class="nav-button">Sobre Nosotros</a>
+        <a href="/proyecto/contacto.html" class="nav-button">Contacto</a>
+        <a href="/proyecto/redes.html" class="nav-button">Redes</a>
+        <a href="/proyecto/mapa.html" class="nav-button">Mapa</a>
+    </div>
+    <div class="formulario-container">
+      <h2>Hablemos de tu proyecto</h2>
+
+      <form action="info.html" method="POST" class="contact-form">
+        
+        <div class="form-group">
+          <fieldset class="form-fieldset">
+            <legend class="fieldset-legend">Datos Personales</legend>
+            
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="nombre" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="correo" name="correo" required>
+            
+            <label for="contrasena">Contraseña:</label>
+            <input type="password" id="contrasena" name="contrasena">
+          </fieldset>
+        </div>
+
+        <div class="form-group">
+          <fieldset class="form-fieldset">
+            <legend class="fieldset-legend">Cuéntanos más</legend>
+            
+            <label for="msg">Mensaje:</label>
+            <textarea name="mensaje del usuario" id="msg" rows="6" required></textarea>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-submit">Enviar Mensaje</button>
+              <button type="reset" class="btn-reset">Limpiar</button>
+            </div>
+            
+          </fieldset>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 PixArt Studio - Arte digital con estilo
+  </footer>
+
+</body>
+</html>
